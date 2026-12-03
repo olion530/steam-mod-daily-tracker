@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T17:26:08.142862+08:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T21:51:09.774656+08:00",
   "timezone": "Asia/Shanghai",
   "source": {
     "stats": "https://api.steampowered.com/ISteamRemoteStorage/GetPublishedFileDetails/v1/",
@@ -12,13 +12,13 @@
       "name": "Yoink! — Speed Picks",
       "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795933082",
       "steam_result": 1,
-      "views": 684,
-      "subscriptions": 101,
+      "views": 688,
+      "subscriptions": 102,
       "favorites": 31,
       "comments": 2,
       "delta": {
         "views": 4,
-        "subscriptions": 0,
+        "subscriptions": 1,
         "favorites": 0,
         "comments": 0
       }
@@ -28,12 +28,12 @@
       "name": "Always Fight Two Bosses at Any Ascension",
       "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795496818",
       "steam_result": 1,
-      "views": 835,
-      "subscriptions": 143,
+      "views": 840,
+      "subscriptions": 145,
       "favorites": 52,
       "comments": 1,
       "delta": {
-        "views": 7,
+        "views": 5,
         "subscriptions": 2,
         "favorites": 0,
         "comments": 0
@@ -44,14 +44,14 @@
       "name": "Relic Rewards: Choose One of Three",
       "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795496596",
       "steam_result": 1,
-      "views": 58029,
-      "subscriptions": 28793,
-      "favorites": 3515,
+      "views": 58604,
+      "subscriptions": 29285,
+      "favorites": 3559,
       "comments": 60,
       "delta": {
-        "views": 768,
-        "subscriptions": 726,
-        "favorites": 52,
+        "views": 575,
+        "subscriptions": 492,
+        "favorites": 44,
         "comments": 0
       }
     },
@@ -60,13 +60,13 @@
       "name": "ORBSSSSSSS！！！！",
       "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3786269745",
       "steam_result": 1,
-      "views": 2020,
-      "subscriptions": 270,
+      "views": 2022,
+      "subscriptions": 272,
       "favorites": 91,
       "comments": 1,
       "delta": {
         "views": 2,
-        "subscriptions": -3,
+        "subscriptions": 2,
         "favorites": 0,
         "comments": 0
       }
@@ -76,13 +76,13 @@
       "name": "Prismatic Gem",
       "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3778713629",
       "steam_result": 1,
-      "views": 4454,
-      "subscriptions": 349,
+      "views": 4458,
+      "subscriptions": 345,
       "favorites": 132,
       "comments": 12,
       "delta": {
-        "views": 8,
-        "subscriptions": -1,
+        "views": 4,
+        "subscriptions": -4,
         "favorites": 0,
         "comments": 0
       }
@@ -98,7 +98,7 @@
       "comments": 2,
       "delta": {
         "views": 0,
-        "subscriptions": -2,
+        "subscriptions": 0,
         "favorites": 0,
         "comments": 0
       }
@@ -113,7 +113,7 @@
       "favorites": 21,
       "comments": 2,
       "delta": {
-        "views": 1,
+        "views": 0,
         "subscriptions": 0,
         "favorites": 0,
         "comments": 0
