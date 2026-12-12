@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T12:46:17.559551+08:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T12:31:19.842534+08:00",
   "timezone": "Asia/Shanghai",
   "source": {
     "stats": "https://api.steampowered.com/ISteamRemoteStorage/GetPublishedFileDetails/v1/",
@@ -12,12 +12,12 @@
       "name": "Yoink! — Speed Picks",
       "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795933082",
       "steam_result": 1,
-      "views": 707,
-      "subscriptions": 102,
+      "views": 708,
+      "subscriptions": 99,
       "favorites": 32,
       "comments": 2,
       "delta": {
-        "views": 0,
+        "views": 1,
         "subscriptions": -3,
         "favorites": 0,
         "comments": 0
@@ -28,13 +28,13 @@
       "name": "Always Fight Two Bosses at Any Ascension",
       "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795496818",
       "steam_result": 1,
-      "views": 864,
+      "views": 867,
       "subscriptions": 157,
       "favorites": 53,
       "comments": 1,
       "delta": {
         "views": 3,
-        "subscriptions": 3,
+        "subscriptions": 0,
         "favorites": 0,
         "comments": 0
       }
@@ -44,14 +44,14 @@
       "name": "Relic Rewards: Choose One of Three",
       "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795496596",
       "steam_result": 1,
-      "views": 61996,
-      "subscriptions": 31882,
-      "favorites": 3801,
+      "views": 62396,
+      "subscriptions": 32130,
+      "favorites": 3833,
       "comments": 64,
       "delta": {
-        "views": 422,
-        "subscriptions": 285,
-        "favorites": 34,
+        "views": 400,
+        "subscriptions": 248,
+        "favorites": 32,
         "comments": 0
       }
     },
@@ -60,13 +60,13 @@
       "name": "ORBSSSSSSS！！！！",
       "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3786269745",
       "steam_result": 1,
-      "views": 2042,
+      "views": 2046,
       "subscriptions": 268,
       "favorites": 91,
       "comments": 1,
       "delta": {
-        "views": 3,
-        "subscriptions": 1,
+        "views": 4,
+        "subscriptions": 0,
         "favorites": 0,
         "comments": 0
       }
@@ -76,14 +76,14 @@
       "name": "Prismatic Gem",
       "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3778713629",
       "steam_result": 1,
-      "views": 4506,
-      "subscriptions": 345,
-      "favorites": 132,
+      "views": 4511,
+      "subscriptions": 344,
+      "favorites": 133,
       "comments": 12,
       "delta": {
-        "views": 4,
-        "subscriptions": 0,
-        "favorites": 0,
+        "views": 5,
+        "subscriptions": -1,
+        "favorites": 1,
         "comments": 0
       }
     },
@@ -92,13 +92,13 @@
       "name": "德纳修斯大帝 / Sire Denathrius",
       "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3772547670",
       "steam_result": 1,
-      "views": 1457,
+      "views": 1459,
       "subscriptions": 160,
       "favorites": 37,
       "comments": 2,
       "delta": {
         "views": 2,
-        "subscriptions": 1,
+        "subscriptions": 0,
         "favorites": 0,
         "comments": 0
       }
