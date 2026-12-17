@@ -1,13 +1,13 @@
-# STS2 MOD 日报 — 2026-12-17
+# STS2 MOD 日报 — 2026-12-18
 
-采集时间：2026-12-17 04:25:37（Asia/Shanghai）
+采集时间：2026-12-18 01:20:25（Asia/Shanghai）
 
 | MOD | 浏览量 | 较昨日 | 订阅量 | 较昨日 | 收藏量 | 较昨日 | 留言 | 较昨日 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Yoink! — Speed Picks | 715 | +1 | 99 | 0 | 32 | 0 | 2 | 0 |
-| Always Fight Two Bosses at Any Ascension | 881 | +2 | 164 | +1 | 54 | 0 | 1 | 0 |
-| Relic Rewards: Choose One of Three | 64,319 | +226 | 33,419 | +148 | 3,982 | +22 | 65 | 0 |
-| ORBSSSSSSS！！！！ | 2,059 | +1 | 266 | -1 | 92 | 0 | 1 | 0 |
-| Prismatic Gem | 4,537 | +4 | 338 | 0 | 136 | 0 | 12 | 0 |
-| 德纳修斯大帝 / Sire Denathrius | 1,462 | +1 | 160 | 0 | 37 | 0 | 2 | 0 |
+| Yoink! — Speed Picks | 716 | +1 | 97 | -2 | 32 | 0 | 2 | 0 |
+| Always Fight Two Bosses at Any Ascension | 884 | +3 | 165 | +1 | 54 | 0 | 1 | 0 |
+| Relic Rewards: Choose One of Three | 64,614 | +295 | 33,635 | +216 | 4,010 | +28 | 65 | 0 |
+| ORBSSSSSSS！！！！ | 2,066 | +7 | 266 | 0 | 93 | +1 | 1 | 0 |
+| Prismatic Gem | 4,546 | +9 | 339 | +1 | 136 | 0 | 12 | 0 |
+| 德纳修斯大帝 / Sire Denathrius | 1,463 | +1 | 161 | +1 | 37 | 0 | 2 | 0 |
 | OUCHMOD | 806 | 0 | 42 | 0 | 21 | 0 | 2 | 0 |
